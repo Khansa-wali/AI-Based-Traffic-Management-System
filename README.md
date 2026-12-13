@@ -59,6 +59,22 @@ python -m http.server 5500
 ```
 Open http://localhost:5500/login.html
 
+
+## Screenshots
+![Traffic Prediction](screenshots/Traffic-prediction-page.png)
+![Road Damage Detection](screenshots/Road-damage-page.png)
+![Authority Dashboard](screenshots/Authority-dashboard.png)
+![Route Planner](screenshots/route-planner-page.png)
+![Route planner results](screenshots/Route-planner-2.png)
+![Main front page](screenshots/main-index-page.png)
+![Backend page](screenshots/backend-running.png)
+![Login Page](screenshots/login-page.png)
+![Register Page](screenshots/registeration-page.png)
+
+
+## Demo Video
+[Watch the demo](https://drive.google.com/file/d/18L7ECIKTrQLqHL0IjYPoqMrDYd5-gKii/view?usp=sharing)
+
 ## Limitations and Future Work
 - Emergency vehicle priority (planned; no trained model yet)
 - Live camera feeds in place of sample images
@@ -66,4 +82,4 @@ Open http://localhost:5500/login.html
 - Cloud deployment
 
 ## Author
-Developed by **Khansa WALI**, The Islmai Universit of Bahawalpur / Department of Computer Science, 2021-2025.
+Developed by **Khansa WALI**, The Islamia University of Bahawalpur / Department of Computer Science, 2021-2025.
